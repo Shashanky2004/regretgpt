@@ -1,0 +1,5 @@
+{
+  "name": "RegretGPT",
+  "description": "Simulate future outcomes of life decisions, estimate regret probabilities, and compare options using Gemini 3 Pro.",
+  "requestFramePermissions": []
+}
